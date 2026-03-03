@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background-color: #fbf6f6;
+}
+
+.container {
+    width: 300px;
+    background: rgb(152, 138, 221);
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+}
+
+Button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(246, 28, 191);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+}
